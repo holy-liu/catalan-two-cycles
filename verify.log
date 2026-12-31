@@ -1,0 +1,15 @@
+A402815, n = 0..20 1 1 0 0 1 0 2 0 0 0 3 0 8 0 4 0 12 0 44 0 48
+A402810, n = 0..20 1 1 2 0 3 8 4 12 44 48 73 272 456 620 1852 4000 6006 14128 34168 59192 120472
+Finite sums agree with the recurrence through size 100.
+Two-cycles, n = 0..20 0 0 1 0 1 4 1 6 22 24 35 136 224 310 924 2000 2997 7064 17062 29596 60212
+All 23714 trees of sizes 0..10 passed inverse, count and image checks.
+Discriminant identity checked through degree 102
+Derived A402815(42) = A402810(20) = 120472
+A082358 raw SHA256 6392177ff598699cd55ec568844d3f17c562bb9af14efa5bbbf05d75369fa3f2
+A082358 agrees for every index from 0 to 23713
+A082357 raw SHA256 4a1f94c76dd9a8406cdb501bf69f3c7fc11729cbdc3b6f56d13ed5ba0b5dedbd
+A082357 agrees for every index from 0 to 23713
+A402802 raw SHA256 36599050b41f9d8b3f353254adf2db32ab7d50c17c3066705f1f39c46bf6085d
+A402802 agrees for every index from 0 to 23713
+A402801 raw SHA256 ba3abe25d3a4f3d60b129b686c8f5c336e537d6d26a2d9bc3885999e6cb1a008
+A402801 agrees for every index from 0 to 23713

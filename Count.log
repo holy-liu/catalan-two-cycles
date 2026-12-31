@@ -1,0 +1,4 @@
+'CatalanFix.recurrence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CatalanFix.swap_action' depends on axioms: [propext, Quot.sound]
+'CatalanFix.switch_L' depends on axioms: [propext, Quot.sound]
+'CatalanFix.switch_M' depends on axioms: [propext, Quot.sound]
